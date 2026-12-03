@@ -20362,7 +20362,7 @@
       "name": "Asciiprofile-heatmap Widget",
       "position": {
         "x": 48,
-        "y": 360
+        "y": 456
       },
       "size": {
         "width": 704,
@@ -20384,6 +20384,88 @@
       "visible": true,
       "zIndex": 3,
       "instanceId": "widget_1796146094595_2"
+    },
+    {
+      "instanceId": "widget_0928ecde-08ab-46b3-93ae-2109d827aab8",
+      "widgetId": "ascii-text",
+      "name": "Ascii-text Widget",
+      "position": {
+        "x": 0,
+        "y": 344
+      },
+      "size": {
+        "width": 800,
+        "height": 120
+      },
+      "config": {
+        "customText": "Niri.Sh",
+        "asciiFont": "block",
+        "charSpacing": 1,
+        "fontSize": 12,
+        "charset": "default",
+        "customCharset": "",
+        "asciiLines": [
+          "██    ██ ████████ ███████▄ ████████       ▄█████  ██    ██",
+          "███   ██    ██    ██    ██    ██         ██       ██    ██",
+          "██▀█  ██    ██    ███████▀    ██          ▀████▄  ████████",
+          "██ ▀█ ██    ██    ██  ▀██▄    ██               ██ ██    ██",
+          "██   ███ ████████ ██    ██ ████████  ██  ██████▀  ██    ██"
+        ],
+        "animationType": "glitch",
+        "animationPreviewKey": 12,
+        "detail": "custom",
+        "cols": 150,
+        "animationDuration": 2000
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4
+    },
+    {
+      "instanceId": "widget_882500a7-4a30-4c93-a714-0cb7f9248b96",
+      "widgetId": "divider",
+      "name": "Divider Widget",
+      "position": {
+        "x": 0,
+        "y": 434
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "backgroundColor": "transparent",
+        "borderColor": "transparent",
+        "textColor": "transparent",
+        "animationType": "typewriter",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 5
+    },
+    {
+      "instanceId": "widget_50a0120a-699d-4c0a-9fee-b8228e2fdb89",
+      "widgetId": "divider",
+      "name": "Divider Widget",
+      "position": {
+        "x": 0,
+        "y": 346
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "backgroundColor": "transparent",
+        "animationType": "typewriter",
+        "animationPreviewKey": 1,
+        "textColor": "transparent",
+        "borderColor": "transparent"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
     }
   ],
   "globalStyles": {
@@ -20400,7 +20482,7 @@
   "templateId": "ascii_native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796306180257_az9p5",
-    "updatedAt": "2026-12-03T13:56:23.164Z"
+    "revision": "rev_1796306521833_ox0cv",
+    "updatedAt": "2026-12-03T14:02:06.647Z"
   }
 }
